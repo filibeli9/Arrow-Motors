@@ -1,0 +1,75 @@
+.carousel-container {
+  width: 100%;
+  height: auto;
+
+  .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .menuItem {
+    position: relative; // Öğe konumlandırmasını göreli yapmak için
+    width: 100%;
+    height: auto; // Örnek boyut
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: background-color 0.3s ease;
+
+    h3 {
+      position: absolute;
+      bottom: 0.2rem;
+      top: auto;
+      left: 50%;
+      right: auto;
+      transform: translateX(-50%);
+      color: white;
+      text-shadow: 2px 2px 2px black;
+      z-index: 2;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s ease;
+      z-index: 1;
+    }
+
+    &:hover::after {
+      background-color: rgba(175, 0, 0, 0.15);
+    }
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.8);
+    border: none;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+  }
+
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 30px; // Ok işaretlerinin boyutu
+  }
+}

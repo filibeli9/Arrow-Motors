@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "TOURING",
+    "slug": "touring",
+    "image": "/modelImgs/mt125.webp"
+  },
+  {
+    "id": 2,
+    "name": "SCOOTER",
+    "slug": "scooter",
+    "image": "/modelImgs/gt-250.webp"
+  },
+  {
+    "id": 3,
+    "name": "CHOPPER & CROSS",
+    "slug": "chopperandcross",
+    "image": "/modelImgs/chopperandcross.webp"
+  },
+  {
+    "id": 4,
+    "name": "CUB",
+    "slug": "cub",
+    "image": "/modelImgs/cub.webp"
+  },
+  {
+    "id": 5,
+    "name": "ATV / T3",
+    "slug": "atv",
+    "image": "/modelImgs/atv.webp"
+  },
+  {
+    "id": 6,
+    "name": "E-SCOOTER",
+    "slug": "e-scooter",
+    "image": "/modelImgs/e-scooter.webp"
+  },
+  {
+    "id": 7,
+    "name": "ELEKTRİKLİ OTOMOBİL",
+    "slug": "elektrikli-otomobil",
+    "image": "/modelImgs/e-car.webp"
+  },
+  {
+    "id": 8,
+    "name": "TRİCYCLE",
+    "slug": "tricycle",
+    "image": "/modelImgs/tricycle (1).webp"
+  },
+  {
+    "id": 9,
+    "name": "E-BİKE",
+    "slug": "e-bike",
+    "image": "/modelImgs/e-bike.webp"
+  }
+]

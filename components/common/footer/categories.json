@@ -1,0 +1,47 @@
+[
+  {
+      "id": 1,
+      "name": "TOURING",
+      "items": ["GS 525", "GP250", "SK250-KV", "SK250 K", "MT125", "ARS200", "AR06", "JAGUAR 200", "CG100 MODİFİYE", "CG 100"]
+  },
+  {
+      "id": 2,
+      "name": "SCOOTER",
+      "items": ["CHINF 318", "GT 250", "BEATRIX", "MAX T 125", "MAX PRO", "MAX JET", "GEMMA", "MALIBU PRO", "MOJITO PRO S", "MOJITO PRO", "GT 125", "MAX-T EASY", "BOSS 125", "SAFARI PRO", "MOJITO 125", "CAPPUCINO S125", "CAPPUCINO 125", "SAFARI 125", "FREEDOM 125", "QUANTUM 125", "VERANO 125", "DAZZLE 125", "CAPPUCINO S50", "CAPPUCINO 50", "MOJITO 50", "FREEDOM 50", "SAFARI 50", "QUANTUM 50", "DAZZLE 50", "SPECIAL ALFA 125", "VESTA 50", "VERANO 50"]
+  },
+  {
+      "id": 3,
+      "name": "CHOPPER & CROSS",
+      "items": ["CR250", "CP 250"]
+  },
+  {
+      "id": 4,
+      "name": "CUB",
+      "items": ["SMART 100", "SMART 50"]
+  },
+  {
+      "id": 5,
+      "name": "ATV / T3",
+      "items": ["HECTOR 450 / T3", "HUNTER 300 / T3"]
+  },
+  {
+      "id": 6,
+      "name": "E-SCOOTER",
+      "items": ["ZR5", "ZR 1", "ANKA 8000", "ATAK 249", "HERKÜL", "BORA", "CASPER NEW"]
+  },
+  {
+      "id": 7,
+      "name": "ELEKTRİKLİ OTOMOBİL",
+      "items": ["AR-EV", "AR-EV VAN", "AR-EV PICKUP"]
+  },
+  {
+      "id": 8,
+      "name": "TRİCYCLE",
+      "items": ["GOLF 01", "AR10000 MOPED", "AR10000 MOPED KABİNLİ", "AR150-5 KARGO", "AR150-5 KARGO KABİNLİ", "FELIX PLUS", "NAVARA NEW", "RÜZGAR NEW", "XLT48 DERYA", "XLT48A NAVARA"]
+  },
+  {
+      "id": 9,
+      "name": "E-BİKE",
+      "items": ["BELGRAD", "BELGRAD MAX", "BERLIN", "EGE", "HAMBURG", "KIEV", "İSTANBUL", "LONDRA", "LYON", "MADRID", "MADRID LUX", "MADRID MAX", "MILAN", "MILAN MAX", "MUNIH", "NAPOLI", "PARIS", "PRAG"]
+  }
+]

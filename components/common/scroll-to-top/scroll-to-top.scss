@@ -1,0 +1,15 @@
+.scroll-to-top {
+    bottom: 1rem;
+    right: 10px !important;
+    z-index: 16;
+  }
+  
+  .scroll-button {
+    
+    cursor: pointer;
+    transition: opacity 0.3s ease-in-out;
+  
+    &:hover {
+      background-color: #cfcfcf !important; 
+    }
+  }

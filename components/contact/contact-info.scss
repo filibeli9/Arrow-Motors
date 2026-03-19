@@ -1,0 +1,44 @@
+@use "../../styles/variables" as v;
+
+
+.contact-info {
+    text-align: center;
+    a {
+      text-decoration: none;
+      font-size: 16px;
+      color: v.$color4;
+      svg {
+        font-size: 1.5rem;
+      }
+    }
+    span {
+      padding-right: 15px;
+    }
+    li {
+      padding-top: 20px;
+      padding-bottom: 20px;
+      list-style-type: none;
+    }
+    li:nth-child(1) {
+      padding-top: 2rem;
+    }
+  }
+  .btn-comment{
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    .btn {
+        border-radius: 0;
+        -webkit-border-radius: 0;
+        -moz-border-radius: 0;
+        -ms-border-radius: 0;
+        -o-border-radius: 0;
+        padding-left: 30px;
+        padding-right: 30px;
+        color: v.$color5;
+        background-color: v.$color2;
+        border:none ;
+  
+      }
+
+}

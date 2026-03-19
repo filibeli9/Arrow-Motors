@@ -1,0 +1,32 @@
+.social-media-links {
+  z-index: 10 !important;
+  right: 10px !important;
+  bottom: 13rem !important;
+  transition: opacity 0.3s ease;
+
+
+  &.hidden {
+    opacity: 0; 
+    pointer-events: none; 
+  }
+
+  .facebook-link:hover {
+    background-color: #365493 !important;
+    color: white !important;
+  }
+  
+  .instagram-link:hover {
+    background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4);
+    color: white !important;
+  }
+  
+  .whatsapp-link:hover {
+    background-color: #1EBEA5 !important;
+    color: white !important;
+  }
+  
+  .youtube-link:hover {
+    background-color: rgb(255, 0, 0) !important;
+    color: rgb(255, 255, 255) !important;
+  }
+}

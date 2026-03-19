@@ -1,0 +1,54 @@
+.fullscreenOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(168, 19, 19, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Ortalanma */
+  z-index: 1000;
+}
+
+.fullscreenImage {
+  max-width: 100vw;
+  max-height: 100vh;
+  object-fit: contain;
+}
+
+
+.closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.prevBtn {
+  position: absolute;
+  left: 20px;
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 100px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.nextBtn {
+  position: absolute;
+  right: 60px;
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 100px;
+  cursor: pointer;
+  z-index: 1001;
+}

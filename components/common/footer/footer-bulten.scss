@@ -1,0 +1,99 @@
+@use "../../../styles/variables" as v;
+
+
+
+.newsletter-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 10rem;
+    margin-bottom: 1rem; /* Form alanının üst kısmına boşluk ekler */
+    @media (min-width: 768px) {
+      flex-direction: row; /* Orta ve büyük ekranlarda yan yana */
+    }
+  
+    .newsletter-content {
+      margin-top: 7rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-right: 2rem;
+  
+      h1 {
+        font-weight: bold;
+        font-size: 3rem;
+        margin-bottom: 2rem;
+      }
+  
+      p {
+        margin-top: 2rem;
+        max-width: 430px;
+        color: v.$color7;
+      }
+    }
+  
+    .newsletter-form-container {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+  
+    .newsletter-form {
+      
+      display: flex;
+      
+      width: 100%;
+      max-width: 700px;
+      position: relative;
+      
+      .input-container {
+        margin-top: 10rem;
+        display: flex;
+        width: 100%;
+        position: relative;
+  
+        input {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 50px;
+            border: 1px solid #333;
+            background-color: #000;
+            color: v.$color7;
+            height: 60px;
+            box-sizing: border-box;
+    
+            &:active + button,
+            &:focus + button {
+              background-color: v.$color7;
+              color: v.$color4;
+            }
+          }
+    
+          button {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            height: 50px;
+            width: 110px;
+            padding: 0 1rem;
+            background-color: v.$color4;
+            color: v.$color7;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+    
+            &:hover {
+              background-color: v.$color7;
+              color: v.$color4;
+            }
+          }
+        }
+      }
+    }
+    
+ 
+    

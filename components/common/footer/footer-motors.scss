@@ -1,0 +1,23 @@
+@use "../../../styles/variables" as v;
+.footer-motors-container {
+
+  
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+  }
+  
+  .dropdown-container {
+    margin: 15px 5px;
+    .dropdown-toggle {
+      white-space: nowrap;
+      color: v.$color5;
+      
+  }
+    .dropdown-toggle:hover {
+      
+      color: v.$color2;
+
+  }
+  }
+  

@@ -1,0 +1,30 @@
+@use "../../styles/variables" as v;
+
+.contact-section {
+  padding: 1rem;
+  .contact-form {
+    .form-control {
+      border-radius: 0;
+      -webkit-border-radius: 0;
+      -moz-border-radius: 0;
+      -ms-border-radius: 0;
+      -o-border-radius: 0;
+      background-color: v.$color6;
+      border: none;
+
+      &:focus {
+        box-shadow: none;
+        outline: none;      }
+    }
+    button {
+      border-radius: 0;
+      -webkit-border-radius: 0;
+      -moz-border-radius: 0;
+      -ms-border-radius: 0;
+      -o-border-radius: 0;
+      padding-left: 30px;
+      padding-right: 30px;
+    }
+  }
+  overflow: hidden;
+}

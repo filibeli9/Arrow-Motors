@@ -1,0 +1,19 @@
+ $breakpoint: 576px;
+.customer-service{
+    padding-top: 2rem;
+    gap: 2rem;
+   @media (max-width: $breakpoint) {
+    h2 {
+    padding-top: 1.5rem;  
+    }
+    .info{
+        padding-left: 2rem;
+    }                           
+}
+.second-img{
+    @media (max-width: $breakpoint) {
+        padding-bottom: 1rem;
+    }
+
+}
+}

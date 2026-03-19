@@ -1,0 +1,1465 @@
+[
+  {
+    "id": 1,
+    "name": "TOURING",
+    "slug": "touring",
+    "image": "/modalsCategoryImages/touring.webp",
+    "items": [
+      {
+        "id": 1,
+        "name": "GS 525",
+        "images": [
+          "/modalsCategoryImages/touring.png",
+          "/modalsCategoryImages/touring2.webp",
+          "/modalsCategoryImages/touring3.webp",
+          "/modalsCategoryImages/touring4.webp",
+          "/modalsCategoryImages/touring5.webp"
+        ],
+        "supDesc": "Arora Touring SK250-KV, hız tutkunları ve macera arayanlar için özel olarak tasarlanmış bir sport motorsiklettir.",
+        "title1": "Yolun Yıldızı Ol, Arora Touring SK250-KV ile Sınırlarını Aş!",
+        "subDesc1": "249cc tek silindirli motoru, 6 vitesli şanzımanı ve çift kanallı ABS fren sistemiyle donatılan bu model, sürücülere güçlü bir performans ve güvenli bir sürüş deneyimi sunar. Bu makalede, Arora Touring SK250-KV'nin özelliklerini ve sürüş deneyimini daha yakından inceleyeceğiz.",
+        "title2": "Güçlü Performans ve Esneklik",
+        "subDesc2": "Arora Touring SK250-KV, 249cc tek silindirli 4 zamanlı motoruyla etkileyici bir güç sağlar. 26.52 Hp güç üreten bu motor, 9000 devirde dönerek dinamik bir sürüş sunar. Ayrıca, 21.5 Nm tork gücüyle de her türlü yol koşulunda güvenli ve stabil bir sürüş sağlar. 6 vitesli şanzımanı sayesinde de sürücülere esnek bir sürüş deneyimi sunar.",
+        "torque": 21.5,
+        "engineCapacity": 249,
+        "power": 26.52,
+        "specifications": [
+          {
+            "title": "SİLİNDİR HACMİ",
+            "value": "249 cc"
+          },
+          {
+            "title": "MOTOR TİPİ",
+            "value": "Tek Silindir 4 Zamanlı"
+          },
+          {
+            "title": "ŞANZIMAN",
+            "value": "6 Vitesli Şanzıman"
+          },
+          {
+            "title": "MAKSİMUM GÜÇ",
+            "value": "26.52 Hp @ 9000 Rpm"
+          },
+          {
+            "title": "MAKSİMUM TORK",
+            "value": "21.5 Nm @ 7500 Hpm"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "Benzin"
+          },
+          {
+            "title": "SOĞUTMA",
+            "value": "Su Soğutmalı"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Ön Double Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "ABS"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "110/70-17"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "150/55-17"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "2020 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "750 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1330 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1390 mm"
+          },
+          {
+            "title": "SELE YÜKSEKLİĞİ",
+            "value": "800 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "163 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "343 kg"
+          },
+          {
+            "title": "ATEŞLEME",
+            "value": "Electric ECU"
+          },
+          {
+            "title": "YAKIT TANKI KAPASİTESİ",
+            "value": "15.5 L"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB"
+          }
+        ],
+        "details": [
+          {
+            "title": "Gelişmiş Güvenlik Özellikleri",
+            "value": "Touring SK250-KV, çift kanallı ABS fren sistemiyle güvenli bir sürüş sağlar. Acil durumlarda daha kısa mesafede durmanıza yardımcı olan bu sistem, sürücünün ve diğer yol kullanıcılarının güvenliğini ön planda tutar. Ayrıca, ön kamera sistemiyle de sürücüye daha fazla güvenlik ve kontrol sağlar."
+          },
+          {
+            "title": "Sporcu Ruhuyla Tasarlandı",
+            "value": "Arora Touring SK250-KV, sporcu ruhuyla tasarlanmış bir motorsiklettir. Yüksek performansı, esnek sürüş özellikleri ve gelişmiş güvenlik sistemiyle sürücülere heyecan verici bir sürüş deneyimi sunar. Her detayı özenle düşünülmüş olan bu model, sürücünün sınırlarını aşmasına ve yolda bir yıldız gibi parlamasına olanak tanır."
+          },
+          {
+            "title": "Sonuç",
+            "value": "Arora Touring SK250-KV, hız, performans ve güvenlik arayan sporcu ruhlu sürücüler için ideal bir seçenektir. Güçlü motoru, esnek sürüş özellikleri ve gelişmiş güvenlik sistemleriyle sürücülere benzersiz bir sürüş deneyimi sunar. Arora Touring SK250-KV ile yola çıkın ve sınırlarınızı aşın!"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "GP250",
+        "images": ["/modalsCategoryImages/gp250.webp"]
+      },
+      {
+        "id": 3,
+        "name": "SK250-KV",
+        "images": ["/modalsCategoryImages/sk250-kv.webp"]
+      },
+      {
+        "id": 5,
+        "name": "SK250 K",
+        "images": ["/modalsCategoryImages/sk250-k.webp"]
+      },
+      {
+        "id": 6,
+        "name": "MT125",
+        "images": ["/modalsCategoryImages/mt125.webp"]
+      },
+      {
+        "id": 7,
+        "name": "SHARK 125",
+        "images": ["/modalsCategoryImages/shark-125.webp"]
+      },
+      {
+        "id": 8,
+        "name": "ARS200",
+        "images": ["/modalsCategoryImages/ars200.webp"]
+      },
+      {
+        "id": 9,
+        "name": "AR06",
+        "images": ["/modalsCategoryImages/ar06-50.webp"]
+      },
+      {
+        "id": 10,
+        "name": "JAGUAR 200",
+        "images": ["/modalsCategoryImages/jaguar-200.webp"]
+      },
+      {
+        "id": 11,
+        "name": "CG100 MODİFİYE",
+        "images": ["/modalsCategoryImages/cg100-modifiye.webp"]
+      },
+      {
+        "id": 12,
+        "name": "CG 100",
+        "images": ["/modalsCategoryImages/cg100.webp"]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "SCOOTER",
+    "slug": "scooter",
+    "image": "/modalsCategoryImages/scooter.webp",
+    "items": [
+      {
+        "id": 13,
+        "name": "CHINF 318",
+        "images": [
+          "/modalsCategoryImages/scooter.png",
+          "/modalsCategoryImages/scooter2.webp",
+          "/modalsCategoryImages/scooter3.webp",
+          "/modalsCategoryImages/scooter4.webp",
+          "/modalsCategoryImages/scooter5.webp",
+          "/modalsCategoryImages/scooter6.webp"
+        ],
+        "supDesc": "Yol, Özgürlük, Tutku",
+        "title1": "Hayatınızdaki Lüks: Chinf 318",
+        "subDesc1": "Yüksek Güç, Benzersiz Performans Özgürlük için tavizsiz 22,5 HP güç ve 23 NM tork üretebilen su soğutmalı Chinf 318 ile tüm yolların üstesinden gelin. 249 cc’lik güçlü motoru ile hızlı ve keyifli bir sürüş deneyimi sunarken, 16 GB depolama alanına sahip ön kamerası ile her anınızı kayıt altına alabilirsiniz. Minimalist çizgileri ve cesur duruşuyla dikkatleri üzerinize çekeceksiniz.",
+        "torque": 23,
+        "engineCapacity": 249,
+        "power": 22.45,
+        "specifications": [
+          {
+            "title": "SİLİNDİR HACMİ",
+            "value": "249 cc"
+          },
+          {
+            "title": "MOTOR TİPİ",
+            "value": "Tek Silindir 4 Zamanlı"
+          },
+          {
+            "title": "ŞANZIMAN",
+            "value": "Otomatik CVT Şanzıman"
+          },
+          {
+            "title": "MAKSİMUM GÜÇ",
+            "value": "22.45 Hp @ 6750 Rpm"
+          },
+          {
+            "title": "MAKSİMUM TORK",
+            "value": "23 Nm @ 5500 Hpm"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "Benzin"
+          },
+          {
+            "title": "SOĞUTMA",
+            "value": "Su Soğutmalı"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Ön Double Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "ABS"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "120/70-14"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "150/70-13"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "2215 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "780 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1395 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1540 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "345 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "345 kg"
+          },
+          {
+            "title": "ATEŞLEME",
+            "value": "Electric ECU"
+          },
+          {
+            "title": "YAKIT TANKI KAPASİTESİ",
+            "value": "12.8 L"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB/TYPE-C"
+          }
+        ],
+        "details": [
+          {
+            "title": "Matrix Şekilli Led Far",
+            "value": "Gece ve gündüz arasındaki farkı hiçbir zaman anlamayacaksınız. Çünkü Chinf 318’in geniş açılı LED farlarıyla her zaman gündüzü yaşayacaksınız."
+          },
+          {
+            "title": "7 inç TFT Ekran",
+            "value": "İster gece ister gündüz; ister yağmurlu ister güneşli her durumda 7 inç TFT ekranıyla tüm veriler elinizin altında."
+          },
+          {
+            "title": "Güvenli Fren Sistemi",
+            "value": "Bosch çift kanallı ABS ile yollar çok daha güvenli. Ön double disk fren, ve karşılıklı çift 4 pistonlu kaliperler."
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "GT 250",
+        "images": ["/modalsCategoryImages/gt-250.webp"]
+      },
+      {
+        "id": 15,
+        "name": "BEATRIX",
+        "images": ["/modalsCategoryImages/beatrix.webp"]
+      },
+      {
+        "id": 16,
+        "name": "MAX T 125",
+        "images": ["/modalsCategoryImages/max-t-125.webp"]
+      },
+      {
+        "id": 17,
+        "name": "MAX PRO",
+        "images": ["/modalsCategoryImages/maxpro.webp"]
+      },
+      {
+        "id": 18,
+        "name": "MAX JET",
+        "images": ["/modalsCategoryImages/maxjet.webp"]
+      },
+      {
+        "id": 19,
+        "name": "GEMMA",
+        "images": ["/modalsCategoryImages/gemma.webp"]
+      },
+      {
+        "id": 20,
+        "name": "MALIBU PRO",
+        "images": ["/modalsCategoryImages/malibu-pro.webp"]
+      },
+      {
+        "id": 21,
+        "name": "MOJITO PRO S",
+        "images": ["/modalsCategoryImages/mojito-pro-s.webp"]
+      },
+      {
+        "id": 22,
+        "name": "MOJITO PRO",
+        "images": ["/modalsCategoryImages/mojito-pro.webp"]
+      },
+      {
+        "id": 23,
+        "name": "GT 125",
+        "images": ["/modalsCategoryImages/aroragt125.webp"]
+      },
+      {
+        "id": 24,
+        "name": "MALIBU",
+        "images": ["/modalsCategoryImages/malibu.webp"]
+      },
+      {
+        "id": 25,
+        "name": "MAX-T EASY",
+        "images": ["/modalsCategoryImages/max-t-easy.webp"]
+      },
+      {
+        "id": 26,
+        "name": "BOSS 125",
+        "images": ["/modalsCategoryImages/boss125.webp"]
+      },
+      {
+        "id": 27,
+        "name": "SAFARI PRO",
+        "images": ["/modalsCategoryImages/safari-pro.webp"]
+      },
+      {
+        "id": 28,
+        "name": "CRV 125",
+        "images": ["/modalsCategoryImages/crv-125.webp"]
+      },
+      {
+        "id": 29,
+        "name": "MOJITO 125",
+        "images": ["/modalsCategoryImages/mojito-125.webp"]
+      },
+      {
+        "id": 30,
+        "name": "CAPPUCINO S125",
+        "images": ["/modalsCategoryImages/cappucino-s125.webp"]
+      },
+      {
+        "id": 31,
+        "name": "CAPPUCINO 125",
+        "images": ["/modalsCategoryImages/cappucino-125.webp"]
+      },
+      {
+        "id": 32,
+        "name": "SAFARI 125",
+        "images": ["/modalsCategoryImages/safari-125.webp"]
+      },
+      {
+        "id": 33,
+        "name": "FREEDOM 125",
+        "images": ["/modalsCategoryImages/freedom-125.webp"]
+      },
+      {
+        "id": 34,
+        "name": "QUANTUM 125",
+        "images": ["/modalsCategoryImages/quantum-125.webp"]
+      },
+      {
+        "id": 35,
+        "name": "VERANO 125",
+        "images": ["/modalsCategoryImages/verano-125.webp"]
+      },
+      {
+        "id": 36,
+        "name": "DAZZLE 125",
+        "images": ["/modalsCategoryImages/dazzle-125.webp"]
+      },
+      {
+        "id": 37,
+        "name": "CAPPUCINO S50",
+        "images": ["/modalsCategoryImages/cappucino-s50.webp"]
+      },
+      {
+        "id": 38,
+        "name": "CAPPUCINO 50",
+        "images": ["/modalsCategoryImages/cappucino-50.webp"]
+      },
+      {
+        "id": 39,
+        "name": "MOJITO 50",
+        "images": ["/modalsCategoryImages/mojito50.webp"]
+      },
+      {
+        "id": 40,
+        "name": "FREEDOM 50",
+        "images": ["/modalsCategoryImages/freedom-50.webp"]
+      },
+      {
+        "id": 41,
+        "name": "SAFARI 50",
+        "images": ["/modalsCategoryImages/safari-50.webp"]
+      },
+      {
+        "id": 42,
+        "name": "QUANTUM 50",
+        "images": ["/modalsCategoryImages/quantum-50.webp"]
+      },
+      {
+        "id": 43,
+        "name": "DAZZLE 50",
+        "images": ["/modalsCategoryImages/dazzle-50.webp"]
+      },
+      {
+        "id": 44,
+        "name": "SPECIAL ALFA 125",
+        "images": ["/modalsCategoryImages/special-alfa125.webp"]
+      },
+      {
+        "id": 45,
+        "name": "VESTA 50",
+        "images": ["/modalsCategoryImages/vesta-50.webp"]
+      },
+      {
+        "id": 46,
+        "name": "VERANO 50",
+        "images": ["/modalsCategoryImages/verano-50.webp"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "CHOPPER & CROSS",
+    "slug": "chopperandcross",
+    "image": "/modalsCategoryImages/chopperandcross.webp",
+    "items": [
+      {
+        "id": 47,
+        "name": "CR250",
+        "images": [
+          "/modalsCategoryImages/chopperandcross.png",
+          "/modalsCategoryImages/chopperandcross2.png",
+          "/modalsCategoryImages/chopperandcross3.png",
+          "/modalsCategoryImages/chopperandcross4.png"
+        ],
+        "supDesc": "Macera Sizi Bekliyor, CR250 ile Yolculuğa Hazır Olun!",
+        "title1": "Arora CR250: Maceraya Yolculuk",
+        "subDesc1": "Yolunuzu macerayla buluşturacak bir yol arkadaşı arıyorsanız, Arora'nın CR250 modeli sizin için mükemmel bir tercih olabilir. Güçlü performansı, keskin tasarımı ve yenilikçi özellikleriyle CR250, maceraperest ruhunuza uygun bir yolculuk sunar.",
+        "title2": "Güç ve Performans",
+        "subDesc2": "CR250, 223cc tek silindirli, 4 zamanlı motoruyla güçlü bir performans sergiler. 16 Hp @ 7500 Rpm maksimum gücü ve 17 Nm @ 5000 Rpm maksimum torkuyla, her zeminde size güçlü bir itiş sağlar. 6 vitesli şanzımanı sayesinde, istediğiniz hız ve güce kolayca ulaşabilirsiniz. Bu özellikler sayesinde, off-road maceralarınızı daha heyecanlı hale getirirken, şehir içinde de dinamik bir sürüş deneyimi sunar.",
+        "torque": 17,
+        "engineCapacity": 223,
+        "power": 16,
+        "specifications": [
+          {
+            "title": "SİLİNDİR HACMİ",
+            "value": "223 cc"
+          },
+          {
+            "title": "MOTOR TİPİ",
+            "value": "Tek Silindir 4 Zamanlı"
+          },
+          {
+            "title": "ŞANZIMAN",
+            "value": "6 Vitesli Şanzıman"
+          },
+          {
+            "title": "MAKSİMUM GÜÇ",
+            "value": "16 HP @ 7500 Rpm"
+          },
+          {
+            "title": "MAKSİMUM TORK",
+            "value": "17 Nm @ 5000 Rpm"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "Benzin"
+          },
+          {
+            "title": "SOĞUTMA",
+            "value": "Hava Soğutmalı"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "90/100-21"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "110/100-18"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "2135 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "855 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1315 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1360 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "140 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "245 kg"
+          },
+          {
+            "title": "ATEŞLEME",
+            "value": "Electric ECU"
+          },
+          {
+            "title": "YAKIT TANKI KAPASİTESİ",
+            "value": "18.5 L"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB/TYPE-C"
+          }
+        ],
+        "details": [
+          {
+            "title": "Güvenlik ve Konfor",
+            "value": "CR250, ön ve arka disk fren sistemleriyle güvenli bir sürüş sunar. Ani duruşlarda etkili bir frenleme sağlayarak, güvenliğinizi ön planda tutar."
+          },
+          {
+            "title": "Güçlü Egzoz Sistemi",
+            "value": "HPF Hyperflow Competition egzoz sistemi, güçlü bir ses ve performans deneyimi sunar."
+          },
+          {
+            "title": "LED Stop ve Sinyaller",
+            "value": "Ön ve arka LED sinyaller, gece ve gündüz güvenliğinizi en üst düzeyde artırır."
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "name": "CP 250",
+        "images": ["/modalsCategoryImages/cp250.webp"]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "CUB",
+    "slug": "cub",
+    "image": "/modalsCategoryImages/cub.webp",
+    "items": [
+      {
+        "id": 49,
+        "name": "SMART 100",
+        "images": [
+          "/modalsCategoryImages/cub.webp",
+          "/modalsCategoryImages/cub2.webp",
+          "/modalsCategoryImages/cub3.webp",
+          "/modalsCategoryImages/cub4.webp",
+          "/modalsCategoryImages/cub5.webp",
+          "/modalsCategoryImages/cub6.webp"
+        ],
+        "supDesc": "Yollara hız ve özgürlük getiren bir efsane doğuyor!",
+        "title1": "Arora FIRTINA 50: Güç, Tarz ve Özgürlüğün Mükemmel Dengesi",
+        "subDesc1": "Arora'nın CUB Serisi FIRTINA 50 modeli! Bu muhteşem motosiklet, sürücülerin kalplerini çalmak için tasarlanmış yüksek performanslı ve şık bir araç.",
+        "torque": 3.3,
+        "engineCapacity": 50,
+        "power": 3.27,
+        "specifications": [
+          {
+            "title": "SİLİNDİR HACMİ",
+            "value": "50 cc"
+          },
+          {
+            "title": "MOTOR TİPİ",
+            "value": "Tek Silindir 4 Zamanlı"
+          },
+          {
+            "title": "ŞANZIMAN",
+            "value": "Yarı Otomatik"
+          },
+          {
+            "title": "MAKSİMUM GÜÇ",
+            "value": "3.27 Hp @ 7250 Rpm"
+          },
+          {
+            "title": "MAKSİMUM TORK",
+            "value": "3.3 Nm @ 6500 Rpm"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "Benzin"
+          },
+          {
+            "title": "SOĞUTMA",
+            "value": "Hava Soğutmalı"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Kampana"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "Kombine"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "2.50-17"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "2.75-17"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "1950 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "685 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1110 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1260 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "92 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "250 kg"
+          },
+          {
+            "title": "ATEŞLEME",
+            "value": "Electric ECU"
+          },
+          {
+            "title": "YAKIT TANKI KAPASİTESİ",
+            "value": "3.5 L"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "name": "SMART 100",
+        "images": ["/modalsCategoryImages/smart100.webp"]
+      },
+      {
+        "id": 51,
+        "name": "SMART 50",
+        "images": ["/modalsCategoryImages/smart50.webp"]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "ATV / T3",
+    "slug": "atv",
+    "image": "/modalsCategoryImages/atv.webp",
+    "items": [
+      {
+        "id": 52,
+        "name": "HECTOR 450 / T3",
+        "images": [
+          "/modalsCategoryImages/atv.webp",
+          "/modalsCategoryImages/atv2.webp",
+          "/modalsCategoryImages/atv3.webp",
+          "/modalsCategoryImages/atv4.webp",
+          "/modalsCategoryImages/atv5.webp"
+        ],
+        "supDesc": "Güç, Dayanıklılık ve Performansın Mükemmel Uyumu!",
+        "title1": "HECTOR 450 / T3: Gücün Yeni Adresi!",
+        "subDesc1": "Arora'nın öncü ATV serisi, HECTOR 450 / T3 modeliyle gücü, performansı ve şıklığı bir araya getiriyor. Bu yeni nesil ATV motorsikleti, macera arayanların vazgeçilmez tercihi olmaya aday.",
+        "title2": "HECTOR 450 / T3",
+        "subDesc2": "Arora'nın öncü ATV serisi, HECTOR 450 / T3 modeliyle gücü, performansı ve şıklığı bir araya getiriyor. Bu yeni nesil ATV motorsikleti, macera arayanların vazgeçilmez tercihi olmaya aday.",
+        "torque": 25,
+        "engineCapacity": 271,
+        "power": 23.15,
+        "specifications": [
+          {
+            "title": "SİLİNDİR HACMİ",
+            "value": "271 cc"
+          },
+          {
+            "title": "MOTOR TİPİ",
+            "value": "Tek Silindir 4 Zamanlı"
+          },
+          {
+            "title": "ŞANZIMAN",
+            "value": "CVT - Otomatik + R"
+          },
+          {
+            "title": "MAKSİMUM GÜÇ",
+            "value": "23.15 Hp @ 5500 rpm"
+          },
+          {
+            "title": "MAKSİMUM TORK",
+            "value": "25 Nm @ 5500 rpm"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "Benzin"
+          },
+          {
+            "title": "SOĞUTMA",
+            "value": "Su Soğutmalı"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "Disk+Disk"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "AT 24×8-12"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "AT 24×10-12"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "2050 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "1186 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1260 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1250 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "346 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "451 kg"
+          },
+          {
+            "title": "ATEŞLEME",
+            "value": "Electric ECU"
+          },
+          {
+            "title": "Ürün Cinsi",
+            "value": "T3 - Traktör"
+          },
+          {
+            "title": "YAKIT TANKI KAPASİTESİ",
+            "value": "14 L"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB/TYPE-C"
+          }
+        ],
+        "details": [
+          {
+            "title": "HECTOR 450 / T3",
+            "value": "271cc tek silindirli 4 zamanlı motoruyla gücünü gösteriyor. Otomatik CVT + R şanzımanı sayesinde sürüşü kolaylaştırırken, su soğutmalı radyatörü motorun daima optimal sıcaklıkta kalmasını sağlıyor. 23.15 Hp @ 5500 Rpm maksimum güç ve 25 Nm @ 5500 Rpm maksimum tork, her anlamda sınırları zorlamak için yeterli."
+          },
+          {
+            "title": "Yenilikçi LED Aydınlatma Sistemi",
+            "value": "Gece sürüşlerinde güvenliği artırırken, keskin dizaynıyla dikkatleri üzerine çekiyor. Üstelik, 3 farklı renk seçeneğiyle her sürücünün tarzına uygun bir seçenek sunuyor."
+          },
+          {
+            "title": "HECTOR 450 / T3 Modeli",
+            "value": "Hem günlük kullanım hem de macera dolu off-road sürüşleri için ideal bir tercih. Dayanıklı yapısı ve yüksek performansıyla her türlü zorluğun üstesinden gelmeye hazır. HECTOR 450 / T3 ile sınırları aşın, özgürlüğün tadını çıkarın!"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "name": "HUNTER 300 / T3",
+        "images": ["/modalsCategoryImages/hunter-300-t3.webp"]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "E-SCOOTER",
+    "slug": "e-scooter",
+    "image": "/modalsCategoryImages/e-scooter.webp",
+    "items": [
+      {
+        "id": 54,
+        "name": "ZR7",
+        "images": [
+          "/modalsCategoryImages/e-scooter.webp",
+          "/modalsCategoryImages/e-scooter2.webp",
+          "/modalsCategoryImages/e-scooter3.webp",
+          "/modalsCategoryImages/e-scooter4.webp",
+          "/modalsCategoryImages/e-scooter5.webp",
+          "/modalsCategoryImages/e-scooter6.webp",
+          "/modalsCategoryImages/e-scooter7.webp",
+          "/modalsCategoryImages/e-scooter8.webp"
+        ],
+        "supDesc": "Sessiz, Şık ve Sürdürülebilir",
+        "title1": "Arora E-Scooter Motosikletleri",
+        "subDesc1": "Arora E-Scooter, şehirdeki her yolculuğu özgürlüğe dönüştürür, çevre dostu performansıyla geleceği bugün yaşamanızı sağlar.",
+        "enginePower": 3,
+        "chargeDistance": 80,
+        "maxSpeed": 70,
+        "specifications": [
+          {
+            "title": "ŞARJ MESAFESİ",
+            "value": "70-80 km"
+          },
+          {
+            "title": "ŞARJ OLMA SÜRESİ",
+            "value": "4-6 Saat"
+          },
+          {
+            "title": "AKÜ",
+            "value": "72V35 Ah GRF AKÜ"
+          },
+          {
+            "title": "MAKSİMUM HIZ",
+            "value": "1 Vites : 30 km/h - 2 Vites : 50 km/h - 3 Vites: 70 km/h"
+          },
+          {
+            "title": "MOTOR GÜCÜ",
+            "value": "3000 W"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "CBS"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "110/70-12"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "110/70-12"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "1185 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "725 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1135 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1320 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "80 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "298 kg"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB - Type-C"
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "name": "ZR 5",
+        "images": ["/modalsCategoryImages/zr5.webp"]
+      },
+      {
+        "id": 56,
+        "name": "ZR 1",
+        "images": ["/modalsCategoryImages/zr1.webp"]
+      },
+      {
+        "id": 57,
+        "name": "ANKA 8000",
+        "images": ["/modalsCategoryImages/anka-8000.webp"]
+      },
+      {
+        "id": 58,
+        "name": "ATAK 249",
+        "images": ["/modalsCategoryImages/atak249.webp"]
+      },
+      {
+        "id": 59,
+        "name": "HERKÜL",
+        "images": ["/modalsCategoryImages/herkul.webp"]
+      },
+      {
+        "id": 60,
+        "name": "BORA",
+        "images": ["/modalsCategoryImages/bora.webp"]
+      },
+      {
+        "id": 61,
+        "name": "CASPER NEW",
+        "images": ["/modalsCategoryImages/casper-new.webp"]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "ELEKTRİKLİ OTOMOBİL",
+    "slug": "elektrikli-otomobil",
+    "image": "/modalsCategoryImages/e-car.png",
+    "items": [
+      {
+        "id": 62,
+        "name": "AR-EV",
+        "images": [
+          "/modalsCategoryImages/e-car.png",
+          "/modalsCategoryImages/e-car2.png",
+          "/modalsCategoryImages/e-car3.webp",
+          "/modalsCategoryImages/e-car4.webp",
+          "/modalsCategoryImages/e-car5.png"
+        ],
+        "supDesc": "E-Car serisindeki son yenilik, AR-EV karşınızda!",
+        "title1": "Yolda Fark Yaratın: AR-EV ile Sürüşün Tadını Çıkarın!",
+        "subDesc1": "Bu model, güçlü bir 72V146 AH lityum batarya ile donatılmış olup, çevre dostu olmanın yanı sıra yumuşak ve sessiz bir sürüş sunmaktadır.",
+        "title2": "Sürdürülebilir Lüks ve İnovasyonun Birleşimi!",
+        "subDesc2": "AR-EV modeli, bir dizi birinci sınıf özelliğiyle tarz, konfor ve verimliliğin mükemmel bir kombinasyonunu sunar. Bluetooth telefon bağlantısı, cep telefonu bağlama/haritalama (CarLife Support), dokunmatik LCD merkezi kontrol paneli ve çok işlevli direksiyon simidi, sürücülerin yoldayken bağlantıda kalmasını sağlar. Hız sabitleyici, arka park sensörü ve arka görüş sürüş asistanı gibi özellikler, güvenliği maksimum seviyeye çıkarırken, tam aralıklı hoparlörler ise eğlenceli bir sürüş deneyimi sunar.",
+        "enginePower": 7.5,
+        "chargeDistance": 150,
+        "maxSpeed": 80,
+        "capacity": 2,
+        "specifications": [
+          {
+            "title": "MODEL",
+            "value": "E-CAR AR-EV"
+          },
+          {
+            "title": "KAPASİTE",
+            "value": "2 KİŞİ"
+          },
+          {
+            "title": "ŞARJ MESAFESİ",
+            "value": "120-150 KM"
+          },
+          {
+            "title": "ŞARJ OLMA SÜRESİ",
+            "value": "4-6 SAAT"
+          },
+          {
+            "title": "AKÜ",
+            "value": "72V146 AH LITHIUM"
+          },
+          {
+            "title": "MOTOR GÜCÜ",
+            "value": "7.5 KW"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "ELEKTRİK"
+          },
+          {
+            "title": "MAKSİMUM HIZ",
+            "value": "80 KM/H"
+          },
+          {
+            "title": "GİRİŞ VOLTAJI",
+            "value": "220-240 V"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "145/70 R12"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "145/70 R12"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "2245 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "1290 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1570 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1500 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "448 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "897 kg"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB"
+          }
+        ],
+        "details": [
+          {
+            "title": "Konfor ve Güvenlikte Mükemmellik",
+            "value": "AR-EV modelindeki lüks deri koltuklar, ayarlanabilir sürücü ve ön yolcu koltukları ile ortam aydınlatması, konforu en üst seviyeye çıkarır. Anahtarsız giriş, otomatik kilitleme, elektrikli aynalar ve tavan güvenlik tutamakları gibi özellikler ise güvenliği ön planda tutar."
+          },
+          {
+            "title": "Basit ve Pratik Şarj İmkanı",
+            "value": "AR-EV'i şarj etmek, akıllı telefonunuzu şarj etmek kadar basittir. Standart bir 220V priz ile şarj adaptörünü yolcu kapısının yanındaki yuvaya takmanız yeterlidir. Bu pratik yöntemle AR-EV, sizi şarj etmek için beklerken sizin için en uygun şekilde güçlenir."
+          },
+          {
+            "title": "Geleceği Sürmek İçin Hazır Olun!",
+            "value": "Arora AR-EV, teknolojiyi, lüksü ve sürdürülebilirliği mükemmel bir şekilde bir araya getiriyor. Bu devrim niteliğindeki AR-EV ile geleceğe cesur adımlarla ilerleyin ve çevre dostu maceranın tadını çıkarın! Arora AR-EV'i tercih ederek, sürdürülebilir lüksün ve inovasyonun keyfini çıkarın!"
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "name": "AR-EV VAN",
+        "images": ["/modalsCategoryImages/ar-ev-van.webp"]
+      },
+      {
+        "id": 64,
+        "name": "AR-EV PICKUP",
+        "images": ["/modalsCategoryImages/ar-ev-pickup.webp"]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "TRİCYCLE",
+    "slug": "tricycle",
+    "image": "/modalsCategoryImages/tricycle.png",
+    "items": [
+      {
+        "id": 65,
+        "name": "GOLF 01",
+        "images": [
+          "/modalsCategoryImages/tricycle.png",
+          "/modalsCategoryImages/tricycle2.png",
+          "/modalsCategoryImages/tricycle3.png",
+          "/modalsCategoryImages/tricycle4.png",
+          "/modalsCategoryImages/tricycle5.png",
+          "/modalsCategoryImages/tricycle6.png"
+        ],
+        "title1": "AR10000 MOPED: Güvenli, Güçlü ve Pratik!",
+        "subDesc1": "ARORA Marka Üç Tekerlekli Bisiklet Serisinin en yeni üyesi AR10000 MOPED, şehir içi ulaşımda mükemmel bir seçenek sunuyor. Bu mini elektrikli araç, pratik ve güvenliği ön planda tutarak her türlü hava koşuluna uygun lastikler ve güvenli fren sistemi ile donatılmıştır.",
+        "title2": "AR10000 MOPED Güç",
+        "subDesc2": "AR10000 MOPED, 72V45AH batarya ve 1200W motoruyla güçlü bir performans sergiler. Maksimum 35 km/saat hıza ulaşabilen bu araç, tek bir şarjla 65 km'ye kadar yol kat edebilme özelliğiyle kullanıcılarına yüksek bir hareket özgürlüğü sunar. Ayrıca, 200 kg'a kadar yük taşıma kapasitesiyle de pratik bir taşıma çözümü sunar.",
+        "maxSpeed": 35,
+        "enginePower": 1.2,
+        "chargeDistance": 65,
+        "specifications": [
+          {
+            "title": "MODEL",
+            "value": "200 kg YÜKLE TEK ŞARJLA 65 KM"
+          },
+          {
+            "title": "KASA ÖLÇÜLERİ",
+            "value": "G/1.10X U/1.60"
+          },
+          {
+            "title": "ŞARJ OLMA SÜRESİ",
+            "value": "8-10 SAAT"
+          },
+          {
+            "title": "AKÜ",
+            "value": "72V45AH"
+          },
+          {
+            "title": "MOTOR GÜCÜ",
+            "value": "1200 W"
+          },
+
+          {
+            "title": "MAKSİMUM HIZ",
+            "value": "35 KM/H"
+          },
+          {
+            "title": "YAKIT TİPİ",
+            "value": "ELEKTRİK"
+          },
+          {
+            "title": "GİRİŞ VOLTAJI",
+            "value": "220-240 V"
+          },
+          {
+            "title": "ÖN FREN",
+            "value": "Disk Fren"
+          },
+          {
+            "title": "ARKA FREN",
+            "value": "Kampana"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "Kombine"
+          },
+          {
+            "title": "ÖN LASTİK",
+            "value": "110/90-16"
+          },
+          {
+            "title": "ARKA LASTİK",
+            "value": "4.00-12"
+          },
+          {
+            "title": "UZUNLUK",
+            "value": "2820 mm"
+          },
+          {
+            "title": "GENİŞLİK",
+            "value": "1000 mm"
+          },
+          {
+            "title": "YÜKSEKLİK",
+            "value": "1300 mm"
+          },
+          {
+            "title": "DİNGİL MESAFESİ",
+            "value": "1970 mm"
+          },
+          {
+            "title": "NET AĞIRLIK",
+            "value": "208 kg"
+          },
+          {
+            "title": "SMAKSİMUM AĞIRLIK",
+            "value": "549 kg"
+          },
+          {
+            "title": "MULTİMEDYA",
+            "value": "USB"
+          }
+        ],
+        "details": [
+          {
+            "title": "1",
+            "value": "MOPED'in yüksek dayanıklılığı, esnek parçaları ve özel olarak tasarlanmış damperi, sert darbelere karşı maksimum koruma sağlar ve sürücüye güven verir. Ayrıca, eşya taşımak için yeterli alan sunmasıyla da kullanımı son derece pratiktir."
+          },
+          {
+            "title": "2",
+            "value": "ARORA Marka'nın \"Üretimde Kalite\" yaklaşımıyla tasarlanan AR10000 MOPED, kullanıcılarına güvenilirlik, dayanıklılık ve konfor sunar. Şehir içi ulaşımı daha kolay ve keyifli hale getiren bu elektrikli araç, şık tasarımı ve pratik kullanımıyla dikkat çekiyor. AR10000 MOPED ile güvenli, güçlü ve pratik bir sürüş deneyimi yaşayın!"
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "name": "AR10000 MOPED",
+        "images": ["/modalsCategoryImages/ar10000-moped.webp"]
+      },
+      {
+        "id": 67,
+        "name": "AR10000 MOPED KABİNLİ",
+        "images": ["/modalsCategoryImages/ar1000-kabinli.webp"]
+      },
+      {
+        "id": 68,
+        "name": "AR150-5 KARGO",
+        "images": ["/modalsCategoryImages/ar150-5-kargo.webp"]
+      },
+      {
+        "id": 69,
+        "name": "AR150-5 KARGO KABİNLİ",
+        "images": ["/modalsCategoryImages/ar150-5-kargo-kabinli.webp"]
+      },
+      {
+        "id": 70,
+        "name": "FELIX PLUS",
+        "images": ["/modalsCategoryImages/felix-plus.webp"]
+      },
+      {
+        "id": 71,
+        "name": "NAVARA NEW",
+        "images": ["/modalsCategoryImages/navara-new.webp"]
+      },
+      {
+        "id": 72,
+        "name": "RÜZGAR NEW",
+        "images": ["/modalsCategoryImages/ruzgar-new.webp"]
+      },
+      {
+        "id": 73,
+        "name": "XLT48 DERYA",
+        "images": ["/modalsCategoryImages/xlt48-derya.webp"]
+      },
+      {
+        "id": 74,
+        "name": "XLT48A NAVARA",
+        "images": ["/modalsCategoryImages/xlt48a-navara.webp"]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "E-BİKE",
+    "slug": "e-bike",
+    "image": "/modalsCategoryImages/e-bike.webp",
+    "items": [
+      {
+        "id": 75,
+        "name": "BELGRAD",
+        "images": ["/modalsCategoryImages/e-bike.png"],
+        "supDesc": "Arora Bisiklet: Güç ve Performansın Mükemmel Dengesi",
+        "title1": "Sessiz Güç, Yolculuğunuzun Yol Arkadaşı",
+        "subDesc1": "Arora bisikletler, tasarım estetiği ve performansı bir araya getiren yenilikçi bir marka olarak bilinir. Özellikle Shimano 7 vitesli modeli, güçlü bir 250 W motoruyla performans ve konforu bir arada sunar.",
+        "title2": "Teknolojik Avantajlar",
+        "subDesc2": "Arora bisikletlerin teknolojik üstünlüğü, kullanıcıya sağladığı konfor ve performansla öne çıkar. Shimano'nun 7 vitesli sistemi, her türlü arazi ve yol koşulunda mükemmel bir sürüş deneyimi sunar. 250 W motor gücü ise bisikletinizi destekler, böylece daha az enerji harcayarak daha uzun mesafeler kat edebilirsiniz.",
+        "maxSpeed": 25,
+        "chargeDistance": 45,
+        "enginePower": 0.25,
+        "specifications": [
+          {
+            "title": "Motor Gücü",
+            "value": "250 W"
+          },
+          {
+            "title": "Motor",
+            "value": "ARORA"
+          },
+          {
+            "title": "ŞANZIMAN",
+            "value": "Shimano 7 Vites"
+          },
+          {
+            "title": "Şarj Mesafesi",
+            "value": "40-50 km"
+          },
+          {
+            "title": "Şarj Olma Süresi",
+            "value": "6-8 Saat"
+          },
+          {
+            "title": "Ağırlık",
+            "value": "28 kg"
+          },
+          {
+            "title": "Akü",
+            "value": "36 V10 Ah"
+          },
+          {
+            "title": "Maks. Hız",
+            "value": "25 Km/h"
+          },
+          {
+            "title": "Giriş Voltajı",
+            "value": "220-240V"
+          },
+          {
+            "title": "FREN SİSTEMİ",
+            "value": "Disk"
+          },
+          {
+            "title": "Lastik Ölçüleri",
+            "value": "CST 20\"*4.0"
+          },
+          {
+            "title": "SELE",
+            "value": "Katlanabilir"
+          }
+        ],
+        "details": [
+          {
+            "title": "Konfor ve Güvenlik",
+            "value": "Arora bisikletler, sürüş esnasında konfor ve güvenliği ön planda tutar. Ergonomik tasarımı sayesinde uzun yolculuklarda bile rahat bir sürüş sağlar. Ayrıca güvenliği artırmak için güçlü fren sistemi ve sağlam şasi yapılarıyla donatılmıştır."
+          },
+          {
+            "title": "Çevre Dostu ve Ekonomik",
+            "value": "Elektrikli bisikletler, çevreye duyarlı bir ulaşım seçeneği olarak öne çıkar. Arora bisikletlerinin düşük enerji tüketimi ve çevreye minimal etkisi, sürdürülebilir bir ulaşım çözümü sunar. Ayrıca, yakıt masraflarından ve trafik sıkışıklığından kaçınarak ekonomik bir ulaşım alternatifi sunar."
+          },
+          {
+            "title": "Arora",
+            "value": "E-bike bisikletler, teknoloji ve tasarımın mükemmel bir kombinasyonunu sunar. Shimano 7 vitesli modeli, güçlü motoru ve ergonomik yapısıyla kullanıcılarına yüksek performans ve konfor sağlar. Çevre dostu ve ekonomik bir ulaşım seçeneği arayanlar için Arora bisikletler her zaman ideal bir tercihtir."
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "name": "BELGRAD MAX",
+        "images": ["/modalsCategoryImages/belgradmax.webp"]
+      },
+      {
+        "id": 77,
+        "name": "BERLIN",
+        "images": ["/modalsCategoryImages/berlin.webp"]
+      },
+      {
+        "id": 78,
+        "name": "EGE",
+        "images": ["/modalsCategoryImages/ege.webp"]
+      },
+      {
+        "id": 79,
+        "name": "HAMBURG",
+        "images": ["/modalsCategoryImages/hamburg.webp"]
+      },
+      {
+        "id": 80,
+        "name": "KIEV",
+        "images": ["/modalsCategoryImages/kiev.webp"]
+      },
+      {
+        "id": 81,
+        "name": "İSTANBUL",
+        "images": ["/modalsCategoryImages/istanbul.webp"]
+      },
+      {
+        "id": 82,
+        "name": "LONDRA",
+        "images": ["/modalsCategoryImages/londra.webp"]
+      },
+      {
+        "id": 83,
+        "name": "LYON",
+        "images": ["/modalsCategoryImages/lyon.webp"]
+      },
+      {
+        "id": 84,
+        "name": "MADRID",
+        "images": ["/modalsCategoryImages/madrid.webp"]
+      },
+      {
+        "id": 85,
+        "name": "MADRID LUX",
+        "images": ["/modalsCategoryImages/madrid-lux.webp"]
+      },
+      {
+        "id": 86,
+        "name": "MADRID MAX",
+        "images": ["/modalsCategoryImages/madrid-max.webp"]
+      },
+      {
+        "id": 87,
+        "name": "MILAN",
+        "images": ["/modalsCategoryImages/milan.webp"]
+      },
+      {
+        "id": 88,
+        "name": "MILAN MAX",
+        "images": ["/modalsCategoryImages/milan-max.webp"]
+      },
+      {
+        "id": 89,
+        "name": "MUNIH",
+        "images": ["/modalsCategoryImages/munih.webp"]
+      },
+      {
+        "id": 90,
+        "name": "NAPOLI",
+        "images": ["/modalsCategoryImages/napoli.webp"]
+      },
+      {
+        "id": 91,
+        "name": "PARIS",
+        "images": ["/modalsCategoryImages/paris.webp"]
+      },
+      {
+        "id": 92,
+        "name": "PRAG",
+        "images": ["/modalsCategoryImages/prag.webp"]
+      }
+    ]
+  }
+]

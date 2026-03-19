@@ -1,0 +1,21 @@
+{
+    "banner": {
+      "imageSrc": "/aboutpage-images/aboutpage-banner.jpeg",
+      "imageAlt": "Class Motors ARORA Konsept Mağazası",
+      "title": "CLASS MOTORS ARORA KONSEPT MAĞAZASI",
+      "subtitle": "Başarımız ve Şirket Geçmişimiz",
+      "description": "Motosiklet tutkunları için güvenin adresi olan Class Motors, ARORA markasının en özel modellerini sizlerle buluşturuyor. Uzun yıllara dayanan deneyimimiz ve tutkumuzla Class Motors olarak, sürücülere ihtiyaçlarına uygun, kaliteli ve özgün tasarımlı motosikletler sunmaya odaklanıyoruz. Size sadece bir motosiklet değil, yeni bir yaşam tarzı sunmayı hedefliyoruz.",
+      "buttons": [
+        {
+          "label": "Katalog",
+          "variant": "light",
+          "className": "about-btn-catalog"
+        },
+        {
+          "label": "İletişim",
+          "variant": "outline-light",
+          "className": "about-btn-contact"
+        }
+      ]
+    }
+  }

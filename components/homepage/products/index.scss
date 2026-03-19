@@ -1,0 +1,62 @@
+@use "@/styles/variables" as v;
+
+.customCard {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+
+  margin-bottom: 1rem; // Alt kartın altında boşluk bırakıldı
+
+  margin-left: 1rem; // Sol boşluk eklendi
+  margin-right: 1rem; // Sağ boşluk eklendi
+  height: 250px;
+  width: 300px;
+
+
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    position: absolute;
+    top: 85%;
+    text-wrap: nowrap;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    transition: top 0.3s ease-in-out;
+    font-size: 1.3rem !important;
+  }
+
+  p {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    transition: opacity 0.3s ease-in-out;
+  }
+
+  &:hover {
+    img {
+      transform: scale(1.1);
+    }
+
+    h2 {
+      top: 50%;
+      color: white !important;
+      text-shadow: 1px 1px 1px rgba(0, 0, 0, 1);
+    }
+
+    p {
+      display: inline !important;
+      text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.5);
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
